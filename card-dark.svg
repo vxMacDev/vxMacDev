@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480" viewBox="0 0 860 480" role="img" aria-label="vxMacDev: 10,574 contributions in 2026, 2,205 pull requests merged" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"><rect x="0.5" y="0.5" width="379" height="479" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480" viewBox="0 0 860 480" role="img" aria-label="vxMacDev: 10,600 contributions in 2026, 2,219 pull requests merged" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"><rect x="0.5" y="0.5" width="379" height="479" rx="6" fill="#0d1117" stroke="#3d444d"/>
 <text x="20" y="34" font-size="17" font-weight="600" fill="#4493f8" text-anchor="start">2026 in numbers</text>
 <text x="20" y="72" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">Contributions</text>
-<text x="360" y="72" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">10,574</text>
+<text x="360" y="72" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">10,600</text>
 <text x="20" y="104" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">Days with work</text>
 <text x="360" y="104" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">199</text>
 <text x="20" y="136" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">Pull requests merged</text>
-<text x="360" y="136" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">2,205</text>
+<text x="360" y="136" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">2,219</text>
 <text x="20" y="168" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">Issues opened</text>
 <text x="360" y="168" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">234</text>
 <text x="20" y="200" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">Repositories</text>
@@ -19,23 +19,23 @@
 <text x="87.8" y="458" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">Mar</text>
 <path d="M105.0 440v-0.0q0 -0.7 0.7 -0.7h20.9q0.7 0 0.7 0.7v0.0z" fill="#338ced"/>
 <text x="116.2" y="458" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">Apr</text>
-<path d="M133.3 440v-0.0q0 -3.3 3.3 -3.3h15.7q3.3 0 3.3 3.3v0.0z" fill="#338ced"/>
+<path d="M133.3 440v-0.0q0 -3.2 3.2 -3.2h15.9q3.2 0 3.2 3.2v0.0z" fill="#338ced"/>
 <text x="144.5" y="458" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">May</text>
-<path d="M161.7 440v-0.0q0 -4 4 -4h14.3q4 0 4 4v0.0z" fill="#338ced"/>
+<path d="M161.7 440v-0.0q0 -3.9 3.9 -3.9h14.5q3.9 0 3.9 3.9v0.0z" fill="#338ced"/>
 <text x="172.8" y="458" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">Jun</text>
 <path d="M190.0 440v-1.4q0 -4 4 -4h14.3q4 0 4 4v1.4z" fill="#338ced"/>
 <text x="201.2" y="458" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">Jul</text>
-<path d="M218.3 440v-0.2q0 -4 4 -4h14.3q4 0 4 4v0.2z" fill="#338ced"/>
+<path d="M218.3 440v-0.1q0 -4 4 -4h14.3q4 0 4 4v0.1z" fill="#338ced"/>
 <text x="229.5" y="458" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">Aug</text>
-<path d="M246.7 440v-10.7q0 -4 4 -4h14.3q4 0 4 4v10.7z" fill="#338ced"/>
+<path d="M246.7 440v-10.6q0 -4 4 -4h14.3q4 0 4 4v10.6z" fill="#338ced"/>
 <text x="257.8" y="458" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">Sep</text>
-<path d="M275.0 440v-36.5q0 -4 4 -4h14.3q4 0 4 4v36.5z" fill="#338ced"/>
+<path d="M275.0 440v-36.3q0 -4 4 -4h14.3q4 0 4 4v36.3z" fill="#338ced"/>
 <text x="286.2" y="458" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">Oct</text>
-<path d="M303.3 440v-29.1q0 -4 4 -4h14.3q4 0 4 4v29.1z" fill="#338ced"/>
+<path d="M303.3 440v-28.9q0 -4 4 -4h14.3q4 0 4 4v28.9z" fill="#338ced"/>
 <text x="314.5" y="458" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">Nov</text>
 <path d="M331.7 440v-126.0q0 -4 4 -4h14.3q4 0 4 4v126.0z" fill="#338ced"/>
 <text x="342.8" y="458" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">Dec</text>
-<text x="342.8" y="303.0" font-size="11" font-weight="600" fill="#f0f6fc" text-anchor="middle">5,816</text>
+<text x="342.8" y="303.0" font-size="11" font-weight="600" fill="#f0f6fc" text-anchor="middle">5,842</text>
 <path d="M20 440.5h340" stroke="#3d444d"/>
 <rect x="392.5" y="0.5" width="467" height="307" rx="6" fill="#0d1117" stroke="#3d444d"/>
 <text x="412" y="34" font-size="17" font-weight="600" fill="#4493f8" text-anchor="start">What I&#x27;m building</text>
@@ -48,7 +48,7 @@
 <text x="840" y="105" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">1,271</text>
 <text x="412" y="134" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">ProsperitySMP</text>
 <text x="412" y="150" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Minecraft economy server</text>
-<text x="840" y="140" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">1,229</text>
+<text x="840" y="140" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">1,241</text>
 <text x="412" y="169" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Video pipeline</text>
 <text x="412" y="185" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Scripts, renders and checks gaming videos</text>
 <text x="840" y="175" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">481</text>
@@ -57,7 +57,7 @@
 <text x="840" y="210" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">141</text>
 <text x="412" y="239" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">FiveM server</text>
 <text x="412" y="255" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Economy, police, fire and EMS scripts</text>
-<text x="840" y="245" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">529</text>
+<text x="840" y="245" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">534</text>
 <text x="412" y="274" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Clod</text>
 <text x="412" y="290" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">A Discord bot that answers out loud</text>
 <text x="840" y="280" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">135</text>
