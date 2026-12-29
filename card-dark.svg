@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480" viewBox="0 0 860 480" role="img" aria-label="vxMacDev: 10,936 contributions in 2026, 2,338 pull requests merged" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"><rect x="0.5" y="0.5" width="379" height="479" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480" viewBox="0 0 860 480" role="img" aria-label="vxMacDev: 10,942 contributions in 2026, 2,340 pull requests merged" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"><rect x="0.5" y="0.5" width="379" height="479" rx="6" fill="#0d1117" stroke="#3d444d"/>
 <text x="20" y="34" font-size="17" font-weight="600" fill="#4493f8" text-anchor="start">2026 in numbers</text>
 <text x="20" y="72" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">Contributions</text>
-<text x="360" y="72" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">10,936</text>
+<text x="360" y="72" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">10,942</text>
 <text x="20" y="104" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">Days with work</text>
-<text x="360" y="104" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">199</text>
+<text x="360" y="104" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">200</text>
 <text x="20" y="136" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">Pull requests merged</text>
-<text x="360" y="136" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">2,338</text>
+<text x="360" y="136" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">2,340</text>
 <text x="20" y="168" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">Issues opened</text>
 <text x="360" y="168" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">234</text>
 <text x="20" y="200" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">Repositories</text>
@@ -35,7 +35,7 @@
 <text x="314.5" y="458" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">Nov</text>
 <path d="M331.7 440v-126.0q0 -4 4 -4h14.3q4 0 4 4v126.0z" fill="#338ced"/>
 <text x="342.8" y="458" font-size="11" font-weight="400" fill="#9198a1" text-anchor="middle">Dec</text>
-<text x="342.8" y="303.0" font-size="11" font-weight="600" fill="#f0f6fc" text-anchor="middle">6,178</text>
+<text x="342.8" y="303.0" font-size="11" font-weight="600" fill="#f0f6fc" text-anchor="middle">6,184</text>
 <path d="M20 440.5h340" stroke="#3d444d"/>
 <rect x="392.5" y="0.5" width="467" height="307" rx="6" fill="#0d1117" stroke="#3d444d"/>
 <text x="412" y="34" font-size="17" font-weight="600" fill="#4493f8" text-anchor="start">What I&#x27;m building</text>
@@ -48,7 +48,7 @@
 <text x="840" y="105" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">1,271</text>
 <text x="412" y="134" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">ProsperitySMP</text>
 <text x="412" y="150" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Minecraft economy server</text>
-<text x="840" y="140" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">1,355</text>
+<text x="840" y="140" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">1,357</text>
 <text x="412" y="169" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="start">Video pipeline</text>
 <text x="412" y="185" font-size="12" font-weight="400" fill="#9198a1" text-anchor="start">Scripts, renders and checks gaming videos</text>
 <text x="840" y="175" font-size="14" font-weight="600" fill="#f0f6fc" text-anchor="end">481</text>
