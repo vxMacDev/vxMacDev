@@ -63,11 +63,11 @@
 <text x="840" y="280" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end">135</text>
 <rect x="392.5" y="320.5" width="467" height="159" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="412" y="354" font-size="17" font-weight="600" fill="#0969da" text-anchor="start">Languages, by size of code</text>
-<rect x="412.0" y="370" width="103.2" height="10" rx="2" fill="#257de0"/>
+<rect x="412.0" y="370" width="103.1" height="10" rx="2" fill="#257de0"/>
 <circle cx="418" cy="400" r="5" fill="#257de0"/>
 <text x="430" y="404" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">TypeScript</text>
 <text x="546" y="404" font-size="13" font-weight="400" fill="#59636e" text-anchor="end">24.6%</text>
-<rect x="517.2" y="370" width="97.0" height="10" rx="2" fill="#f47230"/>
+<rect x="517.1" y="370" width="97.1" height="10" rx="2" fill="#f47230"/>
 <circle cx="563" cy="400" r="5" fill="#f47230"/>
 <text x="575" y="404" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">Python</text>
 <text x="691" y="404" font-size="13" font-weight="400" fill="#59636e" text-anchor="end">23.1%</text>
@@ -83,15 +83,15 @@
 <circle cx="563" cy="426" r="5" fill="#ee7fac"/>
 <text x="575" y="430" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">Luau</text>
 <text x="691" y="430" font-size="13" font-weight="400" fill="#59636e" text-anchor="end">7.4%</text>
-<rect x="769.0" y="370" width="26.6" height="10" rx="2" fill="#008a17"/>
+<rect x="769.0" y="370" width="26.5" height="10" rx="2" fill="#008a17"/>
 <circle cx="708" cy="426" r="5" fill="#008a17"/>
 <text x="720" y="430" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">JavaScript</text>
 <text x="836" y="430" font-size="13" font-weight="400" fill="#59636e" text-anchor="end">6.7%</text>
-<rect x="797.6" y="370" width="12.4" height="10" rx="2" fill="#6a4ce2"/>
+<rect x="797.5" y="370" width="12.3" height="10" rx="2" fill="#6a4ce2"/>
 <circle cx="418" cy="452" r="5" fill="#6a4ce2"/>
 <text x="430" y="456" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">Lua</text>
 <text x="546" y="456" font-size="13" font-weight="400" fill="#59636e" text-anchor="end">3.4%</text>
-<rect x="811.9" y="370" width="26.1" height="10" rx="2" fill="#8c959f"/>
+<rect x="811.8" y="370" width="26.2" height="10" rx="2" fill="#8c959f"/>
 <circle cx="563" cy="452" r="5" fill="#8c959f"/>
 <text x="575" y="456" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">Other</text>
 <text x="691" y="456" font-size="13" font-weight="400" fill="#59636e" text-anchor="end">6.6%</text></svg>
