@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480" viewBox="0 0 860 480" role="img" aria-label="vxMacDev: 11,038 contributions in 2026, 2,365 pull requests merged" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"><rect x="0.5" y="0.5" width="379" height="479" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480" viewBox="0 0 860 480" role="img" aria-label="vxMacDev: 11,061 contributions in 2026, 2,373 pull requests merged" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"><rect x="0.5" y="0.5" width="379" height="479" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="20" y="34" font-size="17" font-weight="600" fill="#0969da" text-anchor="start">2026 in numbers</text>
 <text x="20" y="72" font-size="14" font-weight="400" fill="#59636e" text-anchor="start">Contributions</text>
-<text x="360" y="72" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end">11,038</text>
+<text x="360" y="72" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end">11,061</text>
 <text x="20" y="104" font-size="14" font-weight="400" fill="#59636e" text-anchor="start">Days with work</text>
 <text x="360" y="104" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end">201</text>
 <text x="20" y="136" font-size="14" font-weight="400" fill="#59636e" text-anchor="start">Pull requests merged</text>
-<text x="360" y="136" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end">2,365</text>
+<text x="360" y="136" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end">2,373</text>
 <text x="20" y="168" font-size="14" font-weight="400" fill="#59636e" text-anchor="start">Issues opened</text>
 <text x="360" y="168" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end">234</text>
 <text x="20" y="200" font-size="14" font-weight="400" fill="#59636e" text-anchor="start">Repositories</text>
@@ -25,17 +25,17 @@
 <text x="172.8" y="458" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle">Jun</text>
 <path d="M190.0 440v-1.0q0 -4 4 -4h14.3q4 0 4 4v1.0z" fill="#257de0"/>
 <text x="201.2" y="458" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle">Jul</text>
-<path d="M218.3 440v-0.0q0 -3.9 3.9 -3.9h14.5q3.9 0 3.9 3.9v0.0z" fill="#257de0"/>
+<path d="M218.3 440v-0.0q0 -3.8 3.8 -3.8h14.7q3.8 0 3.8 3.8v0.0z" fill="#257de0"/>
 <text x="229.5" y="458" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle">Aug</text>
 <path d="M246.7 440v-9.6q0 -4 4 -4h14.3q4 0 4 4v9.6z" fill="#257de0"/>
 <text x="257.8" y="458" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle">Sep</text>
-<path d="M275.0 440v-33.5q0 -4 4 -4h14.3q4 0 4 4v33.5z" fill="#257de0"/>
+<path d="M275.0 440v-33.4q0 -4 4 -4h14.3q4 0 4 4v33.4z" fill="#257de0"/>
 <text x="286.2" y="458" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle">Oct</text>
-<path d="M303.3 440v-26.6q0 -4 4 -4h14.3q4 0 4 4v26.6z" fill="#257de0"/>
+<path d="M303.3 440v-26.5q0 -4 4 -4h14.3q4 0 4 4v26.5z" fill="#257de0"/>
 <text x="314.5" y="458" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle">Nov</text>
 <path d="M331.7 440v-126.0q0 -4 4 -4h14.3q4 0 4 4v126.0z" fill="#257de0"/>
 <text x="342.8" y="458" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle">Dec</text>
-<text x="342.8" y="303.0" font-size="11" font-weight="600" fill="#1f2328" text-anchor="middle">6,280</text>
+<text x="342.8" y="303.0" font-size="11" font-weight="600" fill="#1f2328" text-anchor="middle">6,303</text>
 <path d="M20 440.5h340" stroke="#d1d9e0"/>
 <rect x="392.5" y="0.5" width="467" height="307" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="412" y="34" font-size="17" font-weight="600" fill="#0969da" text-anchor="start">What I&#x27;m building</text>
@@ -48,7 +48,7 @@
 <text x="840" y="105" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end">1,271</text>
 <text x="412" y="134" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">ProsperitySMP</text>
 <text x="412" y="150" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Minecraft economy server</text>
-<text x="840" y="140" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end">1,375</text>
+<text x="840" y="140" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end">1,383</text>
 <text x="412" y="169" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">Video pipeline</text>
 <text x="412" y="185" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Scripts, renders and checks gaming videos</text>
 <text x="840" y="175" font-size="14" font-weight="600" fill="#1f2328" text-anchor="end">481</text>
@@ -75,11 +75,11 @@
 <circle cx="708" cy="400" r="5" fill="#00b894"/>
 <text x="720" y="404" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">Java</text>
 <text x="836" y="404" font-size="13" font-weight="400" fill="#59636e" text-anchor="end">19.3%</text>
-<rect x="699.0" y="370" width="36.3" height="10" rx="2" fill="#f2a600"/>
+<rect x="698.9" y="370" width="36.3" height="10" rx="2" fill="#f2a600"/>
 <circle cx="418" cy="426" r="5" fill="#f2a600"/>
 <text x="430" y="430" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">Skript</text>
 <text x="546" y="430" font-size="13" font-weight="400" fill="#59636e" text-anchor="end">8.9%</text>
-<rect x="737.3" y="370" width="29.7" height="10" rx="2" fill="#ee7fac"/>
+<rect x="737.2" y="370" width="29.7" height="10" rx="2" fill="#ee7fac"/>
 <circle cx="563" cy="426" r="5" fill="#ee7fac"/>
 <text x="575" y="430" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">Luau</text>
 <text x="691" y="430" font-size="13" font-weight="400" fill="#59636e" text-anchor="end">7.4%</text>
