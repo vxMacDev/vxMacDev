@@ -66,8 +66,8 @@
 <rect x="412.0" y="370" width="103.1" height="10" rx="2" fill="#338ced"/>
 <circle cx="418" cy="400" r="5" fill="#338ced"/>
 <text x="430" y="404" font-size="13" font-weight="600" fill="#f0f6fc" text-anchor="start">TypeScript</text>
-<text x="546" y="404" font-size="13" font-weight="400" fill="#9198a1" text-anchor="end">24.6%</text>
-<rect x="517.1" y="370" width="97.1" height="10" rx="2" fill="#e76624"/>
+<text x="546" y="404" font-size="13" font-weight="400" fill="#9198a1" text-anchor="end">24.5%</text>
+<rect x="517.1" y="370" width="97.2" height="10" rx="2" fill="#e76624"/>
 <circle cx="563" cy="400" r="5" fill="#e76624"/>
 <text x="575" y="404" font-size="13" font-weight="600" fill="#f0f6fc" text-anchor="start">Python</text>
 <text x="691" y="404" font-size="13" font-weight="400" fill="#9198a1" text-anchor="end">23.2%</text>
@@ -78,8 +78,8 @@
 <rect x="698.9" y="370" width="36.3" height="10" rx="2" fill="#d28e05"/>
 <circle cx="418" cy="426" r="5" fill="#d28e05"/>
 <text x="430" y="430" font-size="13" font-weight="600" fill="#f0f6fc" text-anchor="start">Skript</text>
-<text x="546" y="430" font-size="13" font-weight="400" fill="#9198a1" text-anchor="end">8.9%</text>
-<rect x="737.2" y="370" width="29.7" height="10" rx="2" fill="#e24d8b"/>
+<text x="546" y="430" font-size="13" font-weight="400" fill="#9198a1" text-anchor="end">9.0%</text>
+<rect x="737.3" y="370" width="29.7" height="10" rx="2" fill="#e24d8b"/>
 <circle cx="563" cy="426" r="5" fill="#e24d8b"/>
 <text x="575" y="430" font-size="13" font-weight="600" fill="#f0f6fc" text-anchor="start">Luau</text>
 <text x="691" y="430" font-size="13" font-weight="400" fill="#9198a1" text-anchor="end">7.4%</text>
