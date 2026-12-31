@@ -79,18 +79,18 @@
 <circle cx="418" cy="426" r="5" fill="#d28e05"/>
 <text x="430" y="430" font-size="13" font-weight="600" fill="#f0f6fc" text-anchor="start">Skript</text>
 <text x="546" y="430" font-size="13" font-weight="400" fill="#9198a1" text-anchor="end">9.0%</text>
-<rect x="737.3" y="370" width="29.7" height="10" rx="2" fill="#e24d8b"/>
+<rect x="737.2" y="370" width="29.7" height="10" rx="2" fill="#e24d8b"/>
 <circle cx="563" cy="426" r="5" fill="#e24d8b"/>
 <text x="575" y="430" font-size="13" font-weight="600" fill="#f0f6fc" text-anchor="start">Luau</text>
 <text x="691" y="430" font-size="13" font-weight="400" fill="#9198a1" text-anchor="end">7.4%</text>
-<rect x="768.9" y="370" width="26.5" height="10" rx="2" fill="#0aac23"/>
+<rect x="768.9" y="370" width="26.6" height="10" rx="2" fill="#0aac23"/>
 <circle cx="708" cy="426" r="5" fill="#0aac23"/>
 <text x="720" y="430" font-size="13" font-weight="600" fill="#f0f6fc" text-anchor="start">JavaScript</text>
 <text x="836" y="430" font-size="13" font-weight="400" fill="#9198a1" text-anchor="end">6.7%</text>
 <rect x="797.5" y="370" width="12.3" height="10" rx="2" fill="#9887ef"/>
 <circle cx="418" cy="452" r="5" fill="#9887ef"/>
 <text x="430" y="456" font-size="13" font-weight="600" fill="#f0f6fc" text-anchor="start">Lua</text>
-<text x="546" y="456" font-size="13" font-weight="400" fill="#9198a1" text-anchor="end">3.4%</text>
+<text x="546" y="456" font-size="13" font-weight="400" fill="#9198a1" text-anchor="end">3.3%</text>
 <rect x="811.8" y="370" width="26.2" height="10" rx="2" fill="#656c76"/>
 <circle cx="563" cy="452" r="5" fill="#656c76"/>
 <text x="575" y="456" font-size="13" font-weight="600" fill="#f0f6fc" text-anchor="start">Other</text>
